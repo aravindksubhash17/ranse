@@ -1,0 +1,12 @@
+{
+  "window_seconds": 10.0,
+  "debounce_seconds": 0.25,
+  "min_events": 60,
+  "min_rate": 6.0,
+  "min_renames": 12,
+  "min_deletes": 12,
+  "min_folders": 3,
+  "min_unusual_extensions": 8,
+  "cooldown_seconds": 15.0,
+  "unusual_extensions": [".locked", ".encrypted", ".crypt", ".ransom", ".rsdemo"]
+}

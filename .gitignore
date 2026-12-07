@@ -1,0 +1,11 @@
+.venv/
+.build-venv/
+__pycache__/
+*.py[cod]
+*.log*
+*.jsonl*
+!docs/sample-log.jsonl
+build/
+dist/
+*.spec
+RansomSense-Test-*/

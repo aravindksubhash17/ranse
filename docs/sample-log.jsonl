@@ -1,0 +1,4 @@
+{"type":"example_notice","message":"Illustrative metadata schema only; these records are not measured results."}
+{"type":"event","timestamp":"2026-12-07T12:00:00.000+00:00","kind":"rename","folder":"F1","path":"demo-example.txt","dest_folder":"F1","dest_path":"demo-example.rsdemo"}
+{"type":"alert","timestamp":"2026-12-07T12:00:01.000+00:00","level":"high","reasons":["60 events in 10s (6.0/s); burst thresholds 60 events and 6/s.","12 renames (threshold 12).","8 renames to configured unusual suffixes (threshold 8); not proof of encryption."],"features":{"total":60,"creates":24,"modifies":24,"renames":12,"deletes":0,"folders":1,"extension_changes":12,"unusual_extensions":8,"rate":6.0,"window_seconds":10.0}}
+{"type":"status","timestamp":"2026-12-07T12:00:05.000+00:00","status":"stopped","pending_events_discarded":0}

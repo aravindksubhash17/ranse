@@ -1,0 +1,2 @@
+# Only runtime third-party dependency; Tkinter ships with official Windows Python.
+watchdog==7.1.1
